@@ -1,0 +1,10 @@
+wide | auto | front 3/4 | If you step outside on a freezing morning,
+macro | auto | top | your arms suddenly get covered in tiny bumps.
+medium | auto | front 3/4 | You'd probably think your skin is shivering.
+macro | action | side | But it's actually your hairs standing up.
+cross_section | auto | front | You see, every hair has a tiny muscle attached,
+cross_section | action | front | and when you're cold or scared, they all squeeze,
+cross_section | action | front | yanking each hair upright into a bump.
+macro | auto | side | Furry animals do this to trap warm air
+wide | action | front 3/4 | or look bigger to scare enemies.
+medium | pull_out | front 3/4 | We lost the fur, but kept the bumps.

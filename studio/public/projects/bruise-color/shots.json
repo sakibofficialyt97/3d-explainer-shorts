@@ -1,0 +1,274 @@
+{
+  "title": "Why A Bruise Changes Color 🤔",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.41,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya",
+      "state": "",
+      "vo": "If you bang your arm on a table, a dark purple spot shows up,",
+      "note": "Maya swings her forearm into the table edge, winces, lifts the arm: a purple spot blooms.",
+      "sfx": [
+        {
+          "at": 0.95,
+          "file": "shared/soft_bump.wav",
+          "role": "hero"
+        },
+        {
+          "at": 2.6,
+          "file": "shared/swell.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.41,
+      "end": 8.49,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "maya",
+      "state": "",
+      "vo": "and a few days later, it turns green, then yellow.",
+      "note": "Macro on the bruise: time-lapse purple -> blue -> green ('green') -> yellow ('yellow').",
+      "sfx": [
+        {
+          "at": 1.9,
+          "file": "shared/shimmer.wav",
+          "role": "bed"
+        },
+        {
+          "at": 3.1,
+          "file": "shared/shimmer.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.49,
+      "end": 10.76,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya",
+      "state": "",
+      "vo": "You might think it's getting worse,",
+      "note": "Close on Maya looking down at her forearm, worried; slow blink.",
+      "sfx": [
+        {
+          "at": 0.85,
+          "file": "shared/blink.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.76,
+      "end": 13.56,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "maya",
+      "state": "",
+      "vo": "but that actually means it's healing.",
+      "note": "Macro: the yellow bruise fades away with a soft healing shimmer.",
+      "sfx": [
+        {
+          "at": 0.5,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.85,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.56,
+      "end": 20.66,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "skin_section",
+      "state": "",
+      "vo": "You see, the hit breaks tiny blood vessels under your skin, so blood leaks into the tissue around them.",
+      "note": "Skin cross-section: a table edge hits, skin dents, capillaries tear, red blood cells spill and spread.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 1.08,
+          "file": "shared/sub_thump.wav",
+          "role": "hero"
+        },
+        {
+          "at": 1.42,
+          "file": "shared/pop.wav",
+          "role": "action"
+        },
+        {
+          "at": 4.8,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 20.66,
+      "end": 24.12,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "skin_section",
+      "state": "",
+      "vo": "Cleanup cells then swallow the trapped blood,",
+      "note": "Macrophages crawl in from the sides and swallow the red blood cells.",
+      "sfx": [
+        {
+          "at": 0.4,
+          "file": "shared/bubbles.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.55,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 24.12,
+      "end": 29.1,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "macrophage",
+      "state": "",
+      "vo": "and break its red pigment down into a green one called biliverdin,",
+      "note": "Inside one macrophage: swallowed cells break into red pigment, which turns green on 'green'.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.45,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.7,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 29.1,
+      "end": 32.5,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "macrophage",
+      "state": "",
+      "vo": "then into a yellow one called bilirubin.",
+      "note": "Green pigment turns yellow on 'yellow', then drifts out of the cell.",
+      "sfx": [
+        {
+          "at": 1.2,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.4,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 32.5,
+      "end": 35.33,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya_xray",
+      "state": "",
+      "vo": "The yellow gets carried off to your liver,",
+      "note": "X-ray Maya: glowing yellow bilirubin flows from the bruise up the arm into the liver.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.3,
+          "file": "shared/swell.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.0,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 35.33,
+      "end": 38.12,
+      "type": "close",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "maya_xray",
+      "state": "",
+      "vo": "and some of it ends up coloring your pee.",
+      "note": "Liver -> kidneys -> ureters -> the bladder lights up yellow on 'pee'; ends abruptly.",
+      "sfx": [
+        {
+          "at": 0.2,
+          "file": "shared/bubbles.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.95,
+          "file": "shared/drip.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.15,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        }
+      ]
+    }
+  ]
+}

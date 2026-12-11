@@ -1,0 +1,10 @@
+medium | auto | front 3/4 | If you bang your arm on a table, a dark purple spot shows up,
+macro | auto | front | and a few days later, it turns green, then yellow.
+close | auto | front 3/4 | You might think it's getting worse,
+macro | action | front | but that actually means it's healing.
+cross_section | auto | side | You see, the hit breaks tiny blood vessels under your skin, so blood leaks into the tissue around them.
+cross_section | auto | side | Cleanup cells then swallow the trapped blood,
+macro | auto | front | and break its red pigment down into a green one called biliverdin,
+macro | auto | front | then into a yellow one called bilirubin.
+close | auto | front 3/4 | The yellow gets carried off to your liver,
+close | action | front | and some of it ends up coloring your pee.

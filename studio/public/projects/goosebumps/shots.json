@@ -1,0 +1,236 @@
+{
+  "title": "Why You Get Goosebumps 😳",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.06,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "If you step outside on a freezing morning,",
+      "note": "Snowy sunrise: Aiko (workout clothes) slides the balcony door open and steps out into the cold, hugs herself.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/winter_wind.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.2,
+          "file": "shared/door_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.06,
+      "end": 6.93,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "top",
+      "asset": "",
+      "state": "",
+      "vo": "your arms suddenly get covered in tiny bumps.",
+      "note": "Macro on her forearm skin: goosebumps pop up in waves under low warm light.",
+      "sfx": [
+        {
+          "at": 1.25,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.8,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.4,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.93,
+      "end": 10.27,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "You'd probably think your skin is shivering.",
+      "note": "Aiko shivers, arms wrapped around herself, breath steaming.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/winter_wind.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.27,
+      "end": 13.81,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "But it's actually your hairs standing up.",
+      "note": "Low macro across the skin: the fine hairs rise and stand up.",
+      "sfx": [
+        {
+          "at": 1.9,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.81,
+      "end": 17.48,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "You see, every hair has a tiny muscle attached,",
+      "note": "Skin cross-section: three hair follicles; the tiny arrector muscle on each one glows.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/swell.wav",
+          "role": "transition"
+        },
+        {
+          "at": 2.5,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 17.48,
+      "end": 21.39,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "and when you're cold or scared, they all squeeze,",
+      "note": "A nerve signal races to the muscles; they all squeeze.",
+      "sfx": [
+        {
+          "at": 0.9,
+          "file": "shared/nerve_zap.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.85,
+          "file": "shared/thread_pull.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 21.39,
+      "end": 24.35,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "yanking each hair upright into a bump.",
+      "note": "The muscles yank each follicle upright and the skin above rises into a bump.",
+      "sfx": [
+        {
+          "at": 0.2,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.3,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 24.35,
+      "end": 27.93,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "Furry animals do this to trap warm air",
+      "note": "Thick animal fur in cross-section: it stands up and a glowing layer of warm air gets trapped.",
+      "sfx": [
+        {
+          "at": 1.9,
+          "file": "shared/swell.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 27.93,
+      "end": 30.97,
+      "type": "wide",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "or look bigger to scare enemies.",
+      "note": "Snowy pine forest at sunrise: a porcupine raises its quills and looks twice its size.",
+      "sfx": [
+        {
+          "at": 0.8,
+          "file": "shared/quill_rattle.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 30.97,
+      "end": 35.84,
+      "type": "medium",
+      "camera": "pull_out",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "We lost the fur, but kept the bumps.",
+      "note": "Back on the balcony: Aiko looks at the sunrise, still hugging her arms; slow pull-out over the snowy city. Soft ending.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/winter_wind.wav",
+          "role": "bed"
+        }
+      ]
+    }
+  ]
+}

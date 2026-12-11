@@ -1,0 +1,79 @@
+{
+  "_about": "House style for every video. Remotion (studio/src) and Blender (blender/pipeline.py) both read this file. A project can override any 'mix' value in its shots.json under \"mix\". Rules come from analysing the competitor's Shorts (DECODE_REPORT.md, section 7 and 3b).",
+
+  "mix": {
+    "_reference": "All levels are dB relative to the narrator. Voice and music are levelled to -16 LUFS; every SFX file is levelled so its loudest 100 ms = -12 dBFS RMS (the level of the narrator's loud syllables). Run: python tools/level_audio.py all <project>",
+    "voiceDb": 0,
+    "musicDb": -20,
+    "roles": {
+      "hero": -7,
+      "action": -12,
+      "detail": -16,
+      "transition": -15,
+      "bed": -20
+    },
+    "_roles": {
+      "hero": "one or two per video: the payoff moment (pluck, snip, impact into the section)",
+      "action": "a visible action that matters (tweezers grab, stitches pop, scissors)",
+      "detail": "small repeated actions (each stitch, each tap), textures",
+      "transition": "whooshes on cuts and objects entering/leaving",
+      "bed": "sustained sounds under a shot (bubbling, swelling, machine hum)"
+    },
+    "defaultRole": "action",
+    "masterSfxDb": 0,
+    "repeat": {
+      "_": "the same file again within windowSec gets quieter each time and a slightly different pitch, so repeats don't sound like a machine gun",
+      "windowSec": 3,
+      "stepDb": -1.5,
+      "maxDb": -4.5,
+      "pitchJitter": 0.05
+    },
+    "maxCuesPerSecond": 2
+  },
+
+  "outro": {
+    "_about": "Every video ends softly, never cut dead on the last word. tools/voiceover.py makes the last shot run tailSec past the last spoken word (Blender keeps animating and the camera keeps moving), a quiet resolve sound plays sfxDelay after the last word, and Remotion fades picture, captions and music to fadeTo over the final fadeSec.",
+    "tailSec": 2.2,
+    "fadeSec": 1.0,
+    "fadeTo": "#000000",
+    "sfx": "shared/chime.wav",
+    "sfxRole": "detail",
+    "sfxDelay": 0.25
+  },
+
+  "camera": {
+    "_about": "Named camera moves. push = fraction the camera gets closer over the move (negative = pulls back). arc = degrees of orbit around the subject. tilt = vertical reframe as a fraction of frame height (+ = frame moves up). lensZoom = focal-length increase. hold = seconds the camera waits after the cut before moving. duration = seconds the move takes (null = whole shot). ease: inOut | out | linear.",
+    "presets": {
+      "static":          { "push": 0,     "ease": "linear" },
+      "drift":           { "push": 0.04,  "ease": "linear" },
+      "push_in":         { "push": 0.12,  "ease": "out" },
+      "hold_push":       { "push": 0.15,  "hold": 0.8, "ease": "inOut" },
+      "push_arc":        { "push": 0.12,  "arc": 14, "ease": "inOut" },
+      "push_tilt_up":    { "push": 0.10,  "tilt": 0.05, "ease": "inOut" },
+      "push_tilt_down":  { "push": 0.10,  "tilt": -0.05, "ease": "inOut" },
+      "reveal_pull_out": { "push": -0.40, "duration": 1.6, "ease": "inOut" },
+      "pull_out":        { "push": -0.12, "ease": "inOut" },
+      "slow_zoom":       { "lensZoom": 0.15, "ease": "inOut" },
+      "orbit":           { "push": 0.04,  "arc": 30, "ease": "inOut" },
+      "pan_left":        { "pan": -0.04,  "ease": "inOut" },
+      "pan_right":       { "pan": 0.04,   "ease": "inOut" },
+      "tilt_up":         { "tilt": 0.04,  "ease": "inOut" },
+      "tilt_down":       { "tilt": -0.04, "ease": "inOut" }
+    },
+    "auto": {
+      "_about": "camera: \"auto\" in shots.json picks a move from these rules: first shot, last shot, shots marked \"action\": true, then by shot type, never repeating the previous shot's move.",
+      "first": "hold_push",
+      "last": "reveal_pull_out",
+      "lastSkipTypes": ["cross_section", "product", "wide"],
+      "action": "drift",
+      "byType": {
+        "wide":          ["push_in", "drift"],
+        "medium":        ["push_in", "push_tilt_down"],
+        "close":         ["push_in", "push_arc"],
+        "macro":         ["push_in", "push_tilt_down"],
+        "cross_section": ["push_arc", "push_tilt_up"],
+        "product":       ["drift", "orbit"]
+      }
+    }
+  }
+}

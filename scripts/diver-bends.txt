@@ -1,0 +1,8 @@
+wide | auto | front 3/4 | If your air runs low deep underwater,
+medium | action | side | you'd want to race straight up to the surface.
+medium | action | front 3/4 | But that could leave you twisted in pain.
+cross_section | auto | side | You see, deep down, the pressure squeezes extra nitrogen into your blood.
+macro | auto | front 3/4 | It stays dissolved, like gas in a sealed soda.
+macro | action | front 3/4 | Rise too fast, and it's like popping the cap.
+cross_section | action | side | The nitrogen fizzes into bubbles in your blood and joints.
+wide | pull_out | side | That's why divers rise slowly, and pause to let it escape.

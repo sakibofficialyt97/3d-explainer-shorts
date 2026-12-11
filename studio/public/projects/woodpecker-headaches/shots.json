@@ -1,0 +1,282 @@
+{
+  "title": "Why Woodpeckers Don't Get Headaches 🤔",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.03,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "If you slammed your head into a tree twenty times a second,",
+      "note": "Autumn forest morning: Lucas, a hiker, stands by a big oak watching a woodpecker drum on the trunk above him.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/forest_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.5,
+          "file": "shared/peck_drum.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.4,
+          "file": "shared/peck_drum.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.03,
+      "end": 6.92,
+      "type": "medium",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "you'd knock yourself out in seconds.",
+      "note": "Lucas tries it: he knocks his forehead on the trunk, staggers back dazed, eyes shut, hand on his head.",
+      "sfx": [
+        {
+          "at": 0.25,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 0.5,
+          "file": "shared/head_bonk.wav",
+          "role": "hero"
+        },
+        {
+          "at": 1.5,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.92,
+      "end": 10.03,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "But a woodpecker does it all day long.",
+      "note": "Close on the woodpecker drumming: wood chips fly, the hole grows.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/forest_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.3,
+          "file": "shared/peck_drum.wav",
+          "role": "hero"
+        },
+        {
+          "at": 1.6,
+          "file": "shared/peck_drum.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.03,
+      "end": 13.29,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You'd think its skull works like a soft helmet,",
+      "note": "Cut-away of the woodpecker's head pecking in slow motion; a soft blue cushion appears around the skull (the wrong idea).",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/swell.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.97,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.77,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.57,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.29,
+      "end": 16.6,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "but it's actually stiff, like a hammer.",
+      "note": "The cushion pops away; the skull flashes as solid bone, and a ghost hammer strikes a nail in time with the peck.",
+      "sfx": [
+        {
+          "at": 0.2,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.43,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.47,
+          "file": "shared/hammer_clink.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.6,
+      "end": 20.09,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, the real secret is its brain.",
+      "note": "The camera pushes in on the small brain inside the skull, and it lights up.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 2.6,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 20.09,
+      "end": 24.31,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "It's tiny, and packed so tightly that it barely moves.",
+      "note": "Pecks keep landing; shock rings pass through the head, but the snug little brain barely moves.",
+      "sfx": [
+        {
+          "at": 0.91,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.91,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.91,
+          "file": "shared/peck_tap.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 24.31,
+      "end": 29.49,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "Our heavier brains float in fluid and slam into the skull.",
+      "note": "Cut-away of a human head: the bigger brain floats in blue fluid; the head hits a trunk and the brain slams into the front of the skull.",
+      "sfx": [
+        {
+          "at": 1.6,
+          "file": "shared/bubbles.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.8,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 3.31,
+          "file": "shared/head_bonk.wav",
+          "role": "hero"
+        },
+        {
+          "at": 3.4,
+          "file": "shared/brain_slosh.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 29.49,
+      "end": 35.1,
+      "type": "medium",
+      "camera": "pull_out",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "So a woodpecker can hammer away with no headache.",
+      "note": "Back in the forest: Lucas sits on a log rubbing his forehead while the woodpecker keeps drumming; slow pull-out. Soft ending.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/forest_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.8,
+          "file": "shared/peck_drum.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.6,
+          "file": "shared/peck_drum.wav",
+          "role": "detail"
+        }
+      ]
+    }
+  ]
+}

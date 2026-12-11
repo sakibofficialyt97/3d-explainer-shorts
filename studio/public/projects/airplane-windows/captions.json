@@ -1,0 +1,442 @@
+[
+ {
+  "text": "Have",
+  "start": 0.12,
+  "end": 0.379
+ },
+ {
+  "text": "you",
+  "start": 0.4,
+  "end": 0.53
+ },
+ {
+  "text": "ever",
+  "start": 0.54,
+  "end": 0.769
+ },
+ {
+  "text": "noticed",
+  "start": 0.8,
+  "end": 1.207
+ },
+ {
+  "text": "airplane",
+  "start": 1.28,
+  "end": 1.819
+ },
+ {
+  "text": "windows",
+  "start": 1.84,
+  "end": 2.415
+ },
+ {
+  "text": "never",
+  "start": 2.803,
+  "end": 3.091
+ },
+ {
+  "text": "have",
+  "start": 3.123,
+  "end": 3.422
+ },
+ {
+  "text": "sharp",
+  "start": 3.443,
+  "end": 3.742
+ },
+ {
+  "text": "corners?",
+  "start": 3.763,
+  "end": 4.483
+ },
+ {
+  "text": "You'd",
+  "start": 4.871,
+  "end": 5.181
+ },
+ {
+  "text": "probably",
+  "start": 5.191,
+  "end": 5.639
+ },
+ {
+  "text": "think",
+  "start": 5.671,
+  "end": 5.949
+ },
+ {
+  "text": "that's",
+  "start": 5.991,
+  "end": 6.359
+ },
+ {
+  "text": "just",
+  "start": 6.391,
+  "end": 6.61
+ },
+ {
+  "text": "for",
+  "start": 6.631,
+  "end": 6.788
+ },
+ {
+  "text": "looks.",
+  "start": 6.801,
+  "end": 7.27
+ },
+ {
+  "text": "But",
+  "start": 7.658,
+  "end": 8.11
+ },
+ {
+  "text": "in",
+  "start": 8.228,
+  "end": 8.382
+ },
+ {
+  "text": "nineteen",
+  "start": 8.398,
+  "end": 8.805
+ },
+ {
+  "text": "fifty",
+  "start": 8.858,
+  "end": 9.247
+ },
+ {
+  "text": "four,",
+  "start": 9.258,
+  "end": 9.751
+ },
+ {
+  "text": "sharp",
+  "start": 10.139,
+  "end": 10.577
+ },
+ {
+  "text": "corners",
+  "start": 10.619,
+  "end": 11.046
+ },
+ {
+  "text": "like",
+  "start": 11.099,
+  "end": 11.397
+ },
+ {
+  "text": "these",
+  "start": 11.419,
+  "end": 11.8
+ },
+ {
+  "text": "tore",
+  "start": 12.188,
+  "end": 12.634
+ },
+ {
+  "text": "jets",
+  "start": 12.698,
+  "end": 13.011
+ },
+ {
+  "text": "apart",
+  "start": 13.038,
+  "end": 13.504
+ },
+ {
+  "text": "in",
+  "start": 13.578,
+  "end": 13.734
+ },
+ {
+  "text": "midair.",
+  "start": 13.748,
+  "end": 14.357
+ },
+ {
+  "text": "You",
+  "start": 14.745,
+  "end": 14.894
+ },
+ {
+  "text": "see,",
+  "start": 14.905,
+  "end": 15.289
+ },
+ {
+  "text": "each",
+  "start": 15.545,
+  "end": 15.843
+ },
+ {
+  "text": "flight",
+  "start": 15.865,
+  "end": 16.361
+ },
+ {
+  "text": "pumps",
+  "start": 16.425,
+  "end": 16.702
+ },
+ {
+  "text": "the",
+  "start": 16.745,
+  "end": 16.894
+ },
+ {
+  "text": "cabin",
+  "start": 16.905,
+  "end": 17.332
+ },
+ {
+  "text": "full",
+  "start": 17.385,
+  "end": 17.624
+ },
+ {
+  "text": "of",
+  "start": 17.625,
+  "end": 17.833
+ },
+ {
+  "text": "air,",
+  "start": 17.865,
+  "end": 18.263
+ },
+ {
+  "text": "so",
+  "start": 18.651,
+  "end": 18.807
+ },
+ {
+  "text": "the",
+  "start": 18.821,
+  "end": 18.959
+ },
+ {
+  "text": "body",
+  "start": 18.971,
+  "end": 19.338
+ },
+ {
+  "text": "swells",
+  "start": 19.371,
+  "end": 19.877
+ },
+ {
+  "text": "like",
+  "start": 19.931,
+  "end": 20.103
+ },
+ {
+  "text": "a",
+  "start": 20.111,
+  "end": 20.181
+ },
+ {
+  "text": "balloon.",
+  "start": 20.181,
+  "end": 20.964
+ },
+ {
+  "text": "That",
+  "start": 21.352,
+  "end": 21.629
+ },
+ {
+  "text": "stress",
+  "start": 21.672,
+  "end": 22.216
+ },
+ {
+  "text": "flows",
+  "start": 22.312,
+  "end": 22.594
+ },
+ {
+  "text": "around",
+  "start": 22.627,
+  "end": 22.994
+ },
+ {
+  "text": "windows,",
+  "start": 23.027,
+  "end": 23.6
+ },
+ {
+  "text": "and",
+  "start": 23.988,
+  "end": 24.259
+ },
+ {
+  "text": "a",
+  "start": 24.313,
+  "end": 24.52
+ },
+ {
+  "text": "sharp",
+  "start": 24.552,
+  "end": 24.989
+ },
+ {
+  "text": "corner",
+  "start": 25.032,
+  "end": 25.463
+ },
+ {
+  "text": "squeezes",
+  "start": 25.518,
+  "end": 26.08
+ },
+ {
+  "text": "it",
+  "start": 26.098,
+  "end": 26.28
+ },
+ {
+  "text": "into",
+  "start": 26.312,
+  "end": 26.659
+ },
+ {
+  "text": "one",
+  "start": 26.712,
+  "end": 27.038
+ },
+ {
+  "text": "tiny",
+  "start": 27.112,
+  "end": 27.479
+ },
+ {
+  "text": "spot.",
+  "start": 27.512,
+  "end": 28.074
+ },
+ {
+  "text": "Flight",
+  "start": 28.462,
+  "end": 28.97
+ },
+ {
+  "text": "after",
+  "start": 29.038,
+  "end": 29.394
+ },
+ {
+  "text": "flight,",
+  "start": 29.428,
+  "end": 30.04
+ },
+ {
+  "text": "a",
+  "start": 30.061,
+  "end": 30.222
+ },
+ {
+  "text": "crack",
+  "start": 30.238,
+  "end": 30.718
+ },
+ {
+  "text": "grows",
+  "start": 30.781,
+  "end": 31.159
+ },
+ {
+  "text": "there",
+  "start": 31.181,
+  "end": 31.514
+ },
+ {
+  "text": "until",
+  "start": 31.902,
+  "end": 32.362
+ },
+ {
+  "text": "the",
+  "start": 32.415,
+  "end": 32.569
+ },
+ {
+  "text": "metal",
+  "start": 32.582,
+  "end": 32.943
+ },
+ {
+  "text": "rips",
+  "start": 32.975,
+  "end": 33.391
+ },
+ {
+  "text": "open.",
+  "start": 33.455,
+  "end": 34.114
+ },
+ {
+  "text": "Round",
+  "start": 34.502,
+  "end": 34.852
+ },
+ {
+  "text": "windows",
+  "start": 34.894,
+  "end": 35.3
+ },
+ {
+  "text": "spread",
+  "start": 35.374,
+  "end": 35.753
+ },
+ {
+  "text": "the",
+  "start": 35.774,
+  "end": 35.923
+ },
+ {
+  "text": "stress",
+  "start": 35.934,
+  "end": 36.34
+ },
+ {
+  "text": "evenly,",
+  "start": 36.414,
+  "end": 37.14
+ },
+ {
+  "text": "so",
+  "start": 37.528,
+  "end": 37.748
+ },
+ {
+  "text": "there's",
+  "start": 37.78,
+  "end": 38.164
+ },
+ {
+  "text": "no",
+  "start": 38.188,
+  "end": 38.447
+ },
+ {
+  "text": "weak",
+  "start": 38.5,
+  "end": 38.798
+ },
+ {
+  "text": "spot",
+  "start": 38.819,
+  "end": 39.118
+ },
+ {
+  "text": "to",
+  "start": 39.139,
+  "end": 39.295
+ },
+ {
+  "text": "crack.",
+  "start": 39.308,
+  "end": 39.815
+ }
+]

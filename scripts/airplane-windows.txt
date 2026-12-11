@@ -1,0 +1,14 @@
+medium | auto | front 3/4 | Have you ever noticed airplane windows
+macro | auto | 3/4 | never have sharp corners?
+medium | auto | front 3/4 | You'd probably think that's just for looks.
+wide | auto | side | But in 1954,
+close | auto | 3/4 | sharp corners like these
+wide | action | side | tore jets apart in midair.
+cross_section | auto | side | You see, each flight pumps the cabin full of air,
+cross_section | action | front | so the body swells like a balloon.
+macro | auto | front | That stress flows around windows,
+macro | action | front | and a sharp corner squeezes it into one tiny spot.
+macro | action | front | Flight after flight, a crack grows there
+close | action | 3/4 | until the metal rips open.
+macro | auto | front | Round windows spread the stress evenly,
+medium | auto | front 3/4 | so there's no weak spot to crack.

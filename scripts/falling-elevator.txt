@@ -1,0 +1,7 @@
+wide | auto | front 3/4 | If your elevator cable ever snapped,
+medium | action | side | you'd probably think jumping at the last second would save you.
+cross_section | action | side | But you'd still be falling way faster than you could ever jump.
+cross_section | auto | front 3/4 | You see, elevators hang from several steel cables, and each one can hold the car alone.
+macro | action | side | And if it drops too fast, a spinning governor trips brakes that grip the rails.
+medium | auto | top | If those fail, lie flat on the floor to spread out the impact.
+wide | action | front | In 1945, one woman survived a 75-story elevator fall.

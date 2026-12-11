@@ -1,0 +1,241 @@
+{
+  "title": "Can A Contact Lens Get Lost Behind Your Eye? 😨",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.91,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya",
+      "state": "",
+      "vo": "If you've ever had a contact lens suddenly disappear while putting it in,",
+      "note": "Maya brings the lens to her right eye on her fingertip; touches, blinks, lens is gone.",
+      "sfx": [
+        {
+          "at": 2.7,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.3,
+          "file": "shared/blink.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.91,
+      "end": 8.38,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "maya",
+      "state": "",
+      "vo": "you might panic and think it slipped behind your eyeball,",
+      "note": "Eye macro: lens slips up under the upper lid; eye darts looking for it.",
+      "sfx": [
+        {
+          "at": 1.0,
+          "file": "shared/wet_slide.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.38,
+      "end": 11.98,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya",
+      "state": "",
+      "vo": "and is now lost somewhere inside your head forever.",
+      "note": "Worried face -> head turns to x-ray; glowing lens travels round the eyeball into the head.",
+      "sfx": [
+        {
+          "at": 0.7,
+          "file": "shared/shimmer.wav",
+          "role": "transition"
+        },
+        {
+          "at": 1.6,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.98,
+      "end": 14.35,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "maya",
+      "state": "",
+      "vo": "But that's actually impossible.",
+      "note": "X-ray close: lens slides up and bumps the glowing conjunctival sac, bounces back.",
+      "sfx": [
+        {
+          "at": 0.45,
+          "file": "shared/soft_bump.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.35,
+      "end": 19.44,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "eye_section",
+      "state": "",
+      "vo": "You see, your eye is covered by a thin, clear layer called the conjunctiva,",
+      "note": "Cut-away of eye and lids; conjunctiva draws over the white of the eye.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 1.2,
+          "file": "shared/shimmer.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 19.44,
+      "end": 25.87,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "eye_section",
+      "state": "",
+      "vo": "which stretches over the white of your eye, then folds back on itself to line the inside of your eyelids.",
+      "note": "Conjunctiva reaches the fornix, folds back and lines the inside of both lids.",
+      "sfx": [
+        {
+          "at": 1.0,
+          "file": "shared/shimmer.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 25.87,
+      "end": 29.88,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "eye_section",
+      "state": "",
+      "vo": "This fold creates a sealed pocket that nothing can pass through,",
+      "note": "The two pockets light up: dead ends.",
+      "sfx": [
+        {
+          "at": 0.55,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 29.88,
+      "end": 34.61,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "eye_section",
+      "state": "",
+      "vo": "so the lens can only slide up under your eyelid and get stuck there.",
+      "note": "Cut-away: lens slides off the cornea up into the pocket and stops at the fold.",
+      "sfx": [
+        {
+          "at": 1.0,
+          "file": "shared/wet_slide.wav",
+          "role": "action"
+        },
+        {
+          "at": 3.05,
+          "file": "shared/soft_bump.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 34.61,
+      "end": 37.59,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "maya",
+      "state": "",
+      "vo": "And with a few blinks and some eye drops,",
+      "note": "Head tilted back, eye-drop bottle above the eye, a drop falls, two blinks.",
+      "sfx": [
+        {
+          "at": 1.05,
+          "file": "shared/drip.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.2,
+          "file": "shared/blink.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 37.59,
+      "end": 42.41,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "maya",
+      "state": "",
+      "vo": "it usually slides right back down, exactly where it belongs.",
+      "note": "Macro: lens slides back down onto the iris; reveal pull-out to Maya's face.",
+      "sfx": [
+        {
+          "at": 0.6,
+          "file": "shared/wet_slide.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.8,
+          "file": "shared/chime.wav",
+          "role": "transition"
+        },
+        {
+          "at": 2.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        }
+      ],
+      "cameraScale": 8.0,
+      "cameraHold": 2.0,
+      "cameraDuration": 2.4
+    }
+  ]
+}

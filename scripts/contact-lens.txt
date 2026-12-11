@@ -1,0 +1,10 @@
+medium | auto | front 3/4 | If you've ever had a contact lens suddenly disappear while putting it in,
+macro | auto | front | you might panic and think it slipped behind your eyeball,
+close | auto | front 3/4 | and is now lost somewhere inside your head forever.
+macro | action | front | But that's actually impossible.
+cross_section | auto | side | You see, your eye is covered by a thin, clear layer called the conjunctiva,
+cross_section | auto | side | which stretches over the white of your eye, then folds back on itself to line the inside of your eyelids.
+cross_section | auto | side | This fold creates a sealed pocket that nothing can pass through,
+cross_section | auto | side | so the lens can only slide up under your eyelid and get stuck there.
+close | auto | front 3/4 | And with a few blinks and some eye drops,
+macro | auto | front | it usually slides right back down, exactly where it belongs.

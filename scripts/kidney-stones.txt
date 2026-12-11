@@ -1,0 +1,10 @@
+medium | auto | front 3/4 | If you don't drink enough water,
+macro | auto | front | minerals in your pee can stick together inside your kidney,
+macro | auto | front 3/4 | and slowly grow into a sharp, spiky stone.
+macro | action | side | Then one day, it breaks loose.
+cross_section | auto | side | You see, it has to squeeze through a tube only a few millimeters wide,
+medium | action | front 3/4 | so the tube clamps around it in waves, causing some of the worst pain a person can feel.
+close | auto | front | Bit by bit, it gets pushed down into your bladder,
+close | action | front 3/4 | and finally shoots out when you pee.
+wide | auto | front 3/4 | But if it's too big,
+macro | action | front | doctors blast it into sand with sound waves.

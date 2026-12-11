@@ -1,0 +1,9 @@
+wide | auto | front 3/4 | If you slammed your head into a tree twenty times a second,
+medium | action | side | you'd knock yourself out in seconds.
+wide | auto | side | But a woodpecker does it all day long.
+cross_section | auto | side | You'd think its skull works like a soft helmet,
+cross_section | action | side | but it's actually stiff, like a hammer.
+cross_section | auto | side | You see, the real secret is its brain.
+cross_section | action | side | It's tiny, and packed so tightly that it barely moves.
+cross_section | action | front 3/4 | Our heavier brains float in fluid and slam into the skull.
+medium | pull_out | side | So a woodpecker can hammer away with no headache.

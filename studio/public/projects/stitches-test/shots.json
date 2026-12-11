@@ -1,0 +1,163 @@
+{
+  "title": "How Stitches Heal A Cut 😮 (quality test)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.4,
+      "type": "close",
+      "camera": "push_in",
+      "angle": "front 3/4",
+      "asset": "limb",
+      "state": "stitching",
+      "vo": "When a doctor stitches a cut, a curved needle loops thread through both edges and pulls the skin shut.",
+      "note": "Curved needle rotates through tissue 7 times top to bottom; each stitch grows + knot; wound zips shut behind.",
+      "sfx": [
+        {
+          "at": 0.53,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.25,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.97,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.69,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.41,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 4.13,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 4.85,
+          "file": "shared/needle_pierce.wav",
+          "role": "detail"
+        },
+        {
+          "at": 0.75,
+          "file": "shared/thread_pull.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.91,
+          "file": "shared/thread_pull.wav",
+          "role": "bed"
+        },
+        {
+          "at": 5.07,
+          "file": "shared/thread_pull.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.4,
+      "end": 11.65,
+      "type": "macro",
+      "camera": "slow_zoom",
+      "angle": "high 3/4",
+      "asset": "limb",
+      "state": "inflamed",
+      "vo": "Over the next few days, the area swells as new cells rush in to repair it.",
+      "note": "Redness spreads from the wound line, skin swells around the stitches.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.4,
+          "file": "shared/swell.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.65,
+      "end": 15.85,
+      "type": "cross_section",
+      "camera": "push_in",
+      "angle": "front",
+      "asset": "section",
+      "state": "healing",
+      "vo": "Underneath, fresh collagen and tiny blood vessels fill the gap,",
+      "note": "Section through the wound: collagen fibres and vessels grow, gap fills from the bottom up.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/sub_thump.wav",
+          "role": "action"
+        },
+        {
+          "at": 0.35,
+          "file": "shared/bubbles.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.85,
+      "end": 20.0,
+      "type": "close",
+      "camera": "orbit",
+      "angle": "front",
+      "asset": "limb",
+      "state": "healed",
+      "vo": "until the skin knits back together and the stitches come out.",
+      "note": "Swelling and redness fade to a faint scar; stitches pop off one by one.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.75,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.35,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.95,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.2,
+          "file": "shared/chime.wav",
+          "role": "transition"
+        }
+      ]
+    }
+  ]
+}

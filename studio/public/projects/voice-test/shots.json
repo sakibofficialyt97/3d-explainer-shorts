@@ -1,0 +1,91 @@
+{
+  "title": "Can A Contact Lens Get Lost Behind Your Eye? 😨 (voice test)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.64,
+      "type": "close",
+      "camera": "auto",
+      "angle": "3/4",
+      "asset": "",
+      "state": "",
+      "vo": "If your contact lens suddenly slides off your eye,",
+      "note": "",
+      "sfx": []
+    },
+    {
+      "id": 2,
+      "start": 4.64,
+      "end": 9.58,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "45 high",
+      "asset": "",
+      "state": "",
+      "vo": "you might panic and think it slipped behind your eyeball.",
+      "note": "",
+      "sfx": []
+    },
+    {
+      "id": 3,
+      "start": 9.58,
+      "end": 12.87,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "But that's actually impossible.",
+      "note": "",
+      "sfx": []
+    },
+    {
+      "id": 4,
+      "start": 12.87,
+      "end": 22.62,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, a thin clear layer called the conjunctiva covers the white of your eye and folds back to line your eyelids.",
+      "note": "",
+      "sfx": []
+    },
+    {
+      "id": 5,
+      "start": 22.62,
+      "end": 29.93,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "This forms a sealed pocket, so the lens can only drift up under your eyelid.",
+      "note": "",
+      "sfx": []
+    },
+    {
+      "id": 6,
+      "start": 29.93,
+      "end": 36.0,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "3/4",
+      "asset": "",
+      "state": "",
+      "vo": "And with a few blinks and some eye drops, it usually slides right back out.",
+      "note": "",
+      "sfx": []
+    }
+  ]
+}

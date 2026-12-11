@@ -1,0 +1,53 @@
+{
+  "title": "How A Blister Forms 😮",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.wav",
+  "music": { "file": "shared/bed.mp3", "volume": 0.06 },
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1, "start": 0.0, "end": 2.4, "type": "medium", "camera": "push_in", "angle": "3/4 low",
+      "asset": "foot", "state": "normal",
+      "vo": "If your shoe keeps rubbing your heel,",
+      "note": "Heel inside a stiff shoe, shoe slides up and down 3 times (fast, linear).",
+      "sfx": [{ "at": 0.1, "file": "rub.wav" }, { "at": 1.2, "file": "rub.wav" }]
+    },
+    {
+      "id": 2, "start": 2.4, "end": 5.6, "type": "macro", "camera": "slow_zoom", "angle": "45 high",
+      "asset": "foot", "state": "red",
+      "vo": "the friction starts to tear the layers of your skin apart.",
+      "note": "Skin surface turns red (mask spreads out from centre, ease-in-out).",
+      "postZoom": 0.04
+    },
+    {
+      "id": 3, "start": 5.6, "end": 11.0, "type": "cross_section", "camera": "push_in", "angle": "front",
+      "asset": "skin_section", "state": "split",
+      "vo": "The top layer separates from the layer underneath, leaving a gap.",
+      "note": "Epidermis lifts off the dermis, gap opens (shape key 0 -> 1 over 3 s).",
+      "sfx": [{ "at": 0.0, "file": "shared/sub_thump.wav" }, { "at": 1.0, "file": "stretch.wav" }]
+    },
+    {
+      "id": 4, "start": 11.0, "end": 17.0, "type": "cross_section", "camera": "slow_zoom", "angle": "front",
+      "asset": "skin_section", "state": "fluid",
+      "vo": "Then your body pumps clear fluid into that space to cushion the damaged tissue.",
+      "note": "Clear fluid particles flow up from capillaries and fill the gap; arrows show flow.",
+      "sfx": [{ "at": 0.5, "file": "bubbles.wav", "volume": 0.4 }]
+    },
+    {
+      "id": 5, "start": 17.0, "end": 21.5, "type": "macro", "camera": "orbit", "angle": "3/4",
+      "asset": "foot", "state": "blister",
+      "vo": "That's why you shouldn't pop it, because the skin is protecting the new layer below.",
+      "note": "Blister dome on heel, slow 30 deg orbit, glossy fluid inside."
+    },
+    {
+      "id": 6, "start": 21.5, "end": 26.0, "type": "medium", "camera": "static", "angle": "side",
+      "asset": "foot", "state": "healed",
+      "vo": "And after a few days, the fluid is absorbed and the skin heals.",
+      "note": "Blister flattens and fades to normal skin, foot steps out of frame (loop point).",
+      "sfx": [{ "at": 3.6, "file": "shared/pop_soft.wav" }]
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+[
+ {
+  "text": "If",
+  "start": 0.12,
+  "end": 0.368
+ },
+ {
+  "text": "you",
+  "start": 0.4,
+  "end": 0.608
+ },
+ {
+  "text": "slammed",
+  "start": 0.64,
+  "end": 1.029
+ },
+ {
+  "text": "your",
+  "start": 1.04,
+  "end": 1.207
+ },
+ {
+  "text": "head",
+  "start": 1.21,
+  "end": 1.558
+ },
+ {
+  "text": "into",
+  "start": 1.6,
+  "end": 1.836
+ },
+ {
+  "text": "a",
+  "start": 1.85,
+  "end": 1.989
+ },
+ {
+  "text": "tree",
+  "start": 2.0,
+  "end": 2.416
+ },
+ {
+  "text": "twenty",
+  "start": 2.48,
+  "end": 2.837
+ },
+ {
+  "text": "times",
+  "start": 2.88,
+  "end": 3.157
+ },
+ {
+  "text": "a",
+  "start": 3.2,
+  "end": 3.297
+ },
+ {
+  "text": "second,",
+  "start": 3.297,
+  "end": 3.838
+ },
+ {
+  "text": "you'd",
+  "start": 4.226,
+  "end": 4.541
+ },
+ {
+  "text": "knock",
+  "start": 4.546,
+  "end": 4.786
+ },
+ {
+  "text": "yourself",
+  "start": 4.786,
+  "end": 5.255
+ },
+ {
+  "text": "out",
+  "start": 5.329,
+  "end": 5.596
+ },
+ {
+  "text": "in",
+  "start": 5.649,
+  "end": 5.915
+ },
+ {
+  "text": "seconds.",
+  "start": 5.968,
+  "end": 6.724
+ },
+ {
+  "text": "But",
+  "start": 7.112,
+  "end": 7.319
+ },
+ {
+  "text": "a",
+  "start": 7.332,
+  "end": 7.472
+ },
+ {
+  "text": "woodpecker",
+  "start": 7.482,
+  "end": 8.149
+ },
+ {
+  "text": "does",
+  "start": 8.202,
+  "end": 8.376
+ },
+ {
+  "text": "it",
+  "start": 8.382,
+  "end": 8.629
+ },
+ {
+  "text": "all",
+  "start": 8.682,
+  "end": 8.89
+ },
+ {
+  "text": "day",
+  "start": 8.922,
+  "end": 9.13
+ },
+ {
+  "text": "long.",
+  "start": 9.162,
+  "end": 9.836
+ },
+ {
+  "text": "You'd",
+  "start": 10.224,
+  "end": 10.454
+ },
+ {
+  "text": "think",
+  "start": 10.464,
+  "end": 10.682
+ },
+ {
+  "text": "its",
+  "start": 10.704,
+  "end": 10.911
+ },
+ {
+  "text": "skull",
+  "start": 10.944,
+  "end": 11.377
+ },
+ {
+  "text": "works",
+  "start": 11.419,
+  "end": 11.716
+ },
+ {
+  "text": "like",
+  "start": 11.739,
+  "end": 11.924
+ },
+ {
+  "text": "a",
+  "start": 11.934,
+  "end": 12.047
+ },
+ {
+  "text": "soft",
+  "start": 12.058,
+  "end": 12.415
+ },
+ {
+  "text": "helmet,",
+  "start": 12.458,
+  "end": 13.094
+ },
+ {
+  "text": "but",
+  "start": 13.482,
+  "end": 13.686
+ },
+ {
+  "text": "it's",
+  "start": 13.702,
+  "end": 14.058
+ },
+ {
+  "text": "actually",
+  "start": 14.092,
+  "end": 14.67
+ },
+ {
+  "text": "stiff",
+  "start": 14.723,
+  "end": 15.257
+ },
+ {
+  "text": "like",
+  "start": 15.362,
+  "end": 15.537
+ },
+ {
+  "text": "a",
+  "start": 15.542,
+  "end": 15.73
+ },
+ {
+  "text": "hammer.",
+  "start": 15.762,
+  "end": 16.408
+ },
+ {
+  "text": "You",
+  "start": 16.796,
+  "end": 17.004
+ },
+ {
+  "text": "see,",
+  "start": 17.036,
+  "end": 17.494
+ },
+ {
+  "text": "the",
+  "start": 17.516,
+  "end": 17.724
+ },
+ {
+  "text": "real",
+  "start": 17.756,
+  "end": 18.033
+ },
+ {
+  "text": "secret",
+  "start": 18.076,
+  "end": 18.621
+ },
+ {
+  "text": "is",
+  "start": 18.716,
+  "end": 18.872
+ },
+ {
+  "text": "its",
+  "start": 18.886,
+  "end": 19.138
+ },
+ {
+  "text": "brain.",
+  "start": 19.191,
+  "end": 19.9
+ },
+ {
+  "text": "It's",
+  "start": 20.288,
+  "end": 20.645
+ },
+ {
+  "text": "tiny",
+  "start": 20.688,
+  "end": 21.259
+ },
+ {
+  "text": "and",
+  "start": 21.335,
+  "end": 21.476
+ },
+ {
+  "text": "packed",
+  "start": 21.487,
+  "end": 21.855
+ },
+ {
+  "text": "so",
+  "start": 21.886,
+  "end": 22.153
+ },
+ {
+  "text": "tightly",
+  "start": 22.206,
+  "end": 22.595
+ },
+ {
+  "text": "that",
+  "start": 22.605,
+  "end": 22.787
+ },
+ {
+  "text": "it",
+  "start": 22.795,
+  "end": 22.922
+ },
+ {
+  "text": "barely",
+  "start": 22.935,
+  "end": 23.353
+ },
+ {
+  "text": "moves.",
+  "start": 23.405,
+  "end": 24.118
+ },
+ {
+  "text": "Our",
+  "start": 24.506,
+  "end": 24.843
+ },
+ {
+  "text": "heavier",
+  "start": 24.906,
+  "end": 25.354
+ },
+ {
+  "text": "brains",
+  "start": 25.386,
+  "end": 25.861
+ },
+ {
+  "text": "float",
+  "start": 25.946,
+  "end": 26.383
+ },
+ {
+  "text": "in",
+  "start": 26.426,
+  "end": 26.633
+ },
+ {
+  "text": "fluid",
+  "start": 26.666,
+  "end": 27.264
+ },
+ {
+  "text": "and",
+  "start": 27.38,
+  "end": 27.588
+ },
+ {
+  "text": "slam",
+  "start": 27.62,
+  "end": 28.126
+ },
+ {
+  "text": "into",
+  "start": 28.179,
+  "end": 28.428
+ },
+ {
+  "text": "the",
+  "start": 28.446,
+  "end": 28.573
+ },
+ {
+  "text": "skull.",
+  "start": 28.586,
+  "end": 29.297
+ },
+ {
+  "text": "So",
+  "start": 29.685,
+  "end": 29.944
+ },
+ {
+  "text": "a",
+  "start": 29.976,
+  "end": 30.075
+ },
+ {
+  "text": "woodpecker",
+  "start": 30.075,
+  "end": 30.744
+ },
+ {
+  "text": "can",
+  "start": 30.775,
+  "end": 31.043
+ },
+ {
+  "text": "hammer",
+  "start": 31.095,
+  "end": 31.369
+ },
+ {
+  "text": "away",
+  "start": 31.395,
+  "end": 31.821
+ },
+ {
+  "text": "with",
+  "start": 31.895,
+  "end": 32.114
+ },
+ {
+  "text": "no",
+  "start": 32.135,
+  "end": 32.343
+ },
+ {
+  "text": "headache.",
+  "start": 32.375,
+  "end": 32.9
+ }
+]

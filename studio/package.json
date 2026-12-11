@@ -1,0 +1,23 @@
+{
+  "name": "explainer-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remotion editor for 3D explainer Shorts, driven by a shots.json per project",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "node ../tools/render.mjs",
+    "still": "node ../tools/render.mjs --still",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

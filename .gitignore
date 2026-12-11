@@ -1,0 +1,26 @@
+# secrets: the ai33 API key and voice id live only in .env (copy .env.example)
+.env
+*.env
+
+# everything generated (frames, previews, logs, final MP4s) - see README "output"
+output/
+
+# third-party downloads (MPFB add-on zip, MakeHuman asset pack): install them yourself, see README
+downloads/
+
+# built per machine
+blender/scenes/
+blender/assets/characters/
+*.blend1
+__pycache__/
+*.pyc
+studio/node_modules/
+studio/out/
+
+# per-project generated audio and the renders junction (-> output/<project>/renders)
+studio/public/projects/*/renders
+studio/public/projects/*/_orig/
+studio/public/projects/*/*.mp3
+studio/public/projects/*/*.wav
+studio/public/projects/*/sfx/_orig/
+studio/public/sfx/_orig/

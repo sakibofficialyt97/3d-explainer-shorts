@@ -1,0 +1,316 @@
+{
+  "title": "How Kidney Stones Leave Your Body 😨",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.16,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "omar",
+      "state": "",
+      "vo": "If you don't drink enough water,",
+      "note": "Kitchen. Omar (40s, office shirt) walks past the sink, ignores the water, cracks a soda can and drinks.",
+      "sfx": [
+        {
+          "at": 0.25,
+          "file": "shared/pop.wav",
+          "role": "action"
+        },
+        {
+          "at": 0.85,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.16,
+      "end": 6.18,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "minerals in your pee can stick together inside your kidney,",
+      "note": "Inside the kidney (macro): yellow urine haze, tiny mineral crystals drift and snap together at 'stick together'.",
+      "sfx": [
+        {
+          "at": 0.3,
+          "file": "shared/shimmer.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.03,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.1,
+          "file": "shared/pop.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.18,
+      "end": 10.14,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "and slowly grow into a sharp, spiky stone.",
+      "note": "Same place, closer: the clump grows into a sharp spiky stone ('spiky' = spikes pop).",
+      "sfx": [
+        {
+          "at": 0.4,
+          "file": "shared/swell.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.43,
+          "file": "shared/pop.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.5,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.14,
+      "end": 13.37,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "Then one day, it breaks loose.",
+      "note": "The stone sits on the kidney wall, cracks free at 'breaks' and tumbles into the ureter funnel.",
+      "sfx": [
+        {
+          "at": 2.15,
+          "file": "shared/sub_thump.wav",
+          "role": "hero"
+        },
+        {
+          "at": 2.4,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.37,
+      "end": 18.19,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, it has to squeeze through a tube only a few millimeters wide,",
+      "note": "Ureter cross-section: a tube only a few mm wide, the stone jammed inside, the wall stretched around it.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.9,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.55,
+          "file": "shared/chime.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 18.19,
+      "end": 21.1,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "so the tube clamps around it in waves,",
+      "note": "Same section: the tube's muscle squeezes in waves above the stone, pushing it down a bit each wave.",
+      "sfx": [
+        {
+          "at": 1.0,
+          "file": "shared/wet_slide.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.36,
+          "file": "shared/sub_thump.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.56,
+          "file": "shared/sub_thump.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 21.1,
+      "end": 24.53,
+      "type": "medium",
+      "camera": "action",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "omar",
+      "state": "",
+      "vo": "causing some of the worst pain a person can feel.",
+      "note": "Kitchen. Omar doubles over at the counter, hand pressed on his lower back/side, a red pain glow pulses in waves.",
+      "sfx": [
+        {
+          "at": 0.12,
+          "file": "shared/sub_thump.wav",
+          "role": "hero"
+        },
+        {
+          "at": 0.9,
+          "file": "shared/swell.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 24.53,
+      "end": 28.1,
+      "type": "close",
+      "camera": "auto",
+      "angle": "front",
+      "asset": "omar",
+      "state": "",
+      "vo": "Bit by bit, it gets pushed down into your bladder,",
+      "note": "X-ray Omar: kidneys, ureters, bladder glow; the orange stone steps down the ureter and drops into the bladder.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.57,
+          "file": "shared/soft_bump.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.47,
+          "file": "shared/soft_bump.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.77,
+          "file": "shared/drip.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 28.1,
+      "end": 30.65,
+      "type": "close",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "and finally shoots out when you pee.",
+      "note": "Bathroom: close on the toilet water, the little stone drops in with a plink and ripples at 'pee'.",
+      "sfx": [
+        {
+          "at": 1.95,
+          "file": "shared/drip.wav",
+          "role": "hero"
+        },
+        {
+          "at": 2.0,
+          "file": "shared/bubbles.wav",
+          "role": "bed"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 30.65,
+      "end": 32.48,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "omar",
+      "state": "",
+      "vo": "But if it's too big,",
+      "note": "Clinic: Omar lies on the exam bed, Dr. Priya (scrubs) sets the shock-wave head against his side.",
+      "sfx": [
+        {
+          "at": 0.0,
+          "file": "shared/whoosh.wav",
+          "role": "transition"
+        },
+        {
+          "at": 0.35,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 32.48,
+      "end": 37.78,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front",
+      "asset": "",
+      "state": "",
+      "vo": "doctors blast it into sand with sound waves.",
+      "note": "Inside the kidney: a big stone, shock-wave rings pulse in at 'blast', it shatters into sand at 'sand'.",
+      "sfx": [
+        {
+          "at": 0.77,
+          "file": "shared/sub_thump.wav",
+          "role": "hero"
+        },
+        {
+          "at": 1.64,
+          "file": "shared/pop.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.7,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    }
+  ]
+}

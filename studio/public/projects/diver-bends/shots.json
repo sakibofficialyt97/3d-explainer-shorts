@@ -1,0 +1,238 @@
+{
+  "title": "Why Divers Surface So Slowly 😱",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.22,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "If your air runs low deep underwater,",
+      "note": "Zara, a scuba diver, glides over a sunlit coral reef, lifts her pressure gauge and the needle drops into the red.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/underwater_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.1,
+          "file": "shared/regulator_breath.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.45,
+          "file": "shared/gauge_tick.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.22,
+      "end": 6.04,
+      "type": "medium",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "you'd want to race straight up to the surface.",
+      "note": "She panics, pitches up and kicks hard, racing straight for the bright surface, bubbles streaming.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/underwater_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.4,
+          "file": "shared/bubbles.wav",
+          "role": "detail"
+        },
+        {
+          "at": 0.8,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.04,
+      "end": 8.8,
+      "type": "medium",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "But that could leave you twisted in pain.",
+      "note": "Just under the surface she curls up in pain, hugging her knees; her joints glow red.",
+      "sfx": [
+        {
+          "at": 1.2,
+          "file": "shared/joint_ache.wav",
+          "role": "hero"
+        },
+        {
+          "at": 1.85,
+          "file": "shared/nerve_zap.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8.8,
+      "end": 14.76,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, deep down, the pressure squeezes extra nitrogen into your blood.",
+      "note": "Cut-away of a blood vessel deep underwater: pressure arrows press in and nitrogen dots are pushed into the blood and vanish.",
+      "sfx": [
+        {
+          "at": 2.2,
+          "file": "shared/swell.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.8,
+          "file": "shared/sub_thump.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.9,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.76,
+      "end": 18.99,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "It stays dissolved, like gas in a sealed soda.",
+      "note": "A sealed soda bottle: still, clear liquid, the gas hidden in it as faint dots.",
+      "sfx": [
+        {
+          "at": 0.9,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        },
+        {
+          "at": 2.9,
+          "file": "shared/soft_bump.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 18.99,
+      "end": 22.75,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "Rise too fast, and it's like popping the cap.",
+      "note": "The cap twists and pops off; the soda erupts into fizzing bubbles.",
+      "sfx": [
+        {
+          "at": 0.2,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.55,
+          "file": "shared/soda_pop.wav",
+          "role": "hero"
+        },
+        {
+          "at": 2.7,
+          "file": "shared/fizz.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 22.75,
+      "end": 26.76,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "The nitrogen fizzes into bubbles in your blood and joints.",
+      "note": "Back in the vessel the nitrogen dots merge into growing bubbles that jam the blood cells; red pain pulses.",
+      "sfx": [
+        {
+          "at": 0.9,
+          "file": "shared/bubbles.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.0,
+          "file": "shared/fizz.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.0,
+          "file": "shared/joint_ache.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 26.76,
+      "end": 33.74,
+      "type": "wide",
+      "camera": "pull_out",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "That's why divers rise slowly, and pause to let it escape.",
+      "note": "Zara hangs on the anchor line at a safety stop, breathing out slow bubbles; the camera pulls back to the boat above.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/underwater_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.9,
+          "file": "shared/regulator_breath.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.9,
+          "file": "shared/bubbles.wav",
+          "role": "detail"
+        }
+      ]
+    }
+  ]
+}
