@@ -1,0 +1,202 @@
+{
+  "title": "Why Giraffes Don't Pass Out 🤔",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.47,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "When a giraffe bends to drink, its head drops four meters.",
+      "note": "Golden-hour savanna waterhole. A giraffe stands tall at the bank, splays its front legs and swings its head down about four metres to the water.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/savanna_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 2.7,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 3.9,
+          "file": "shared/water_lap.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.47,
+      "end": 8.07,
+      "type": "medium",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You'd think blood would flood its brain and knock it out.",
+      "note": "Side view of the drinking giraffe. An imagined red glow of blood pours down the long neck into its lowered head, which flushes red and wobbles as if about to black out.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/savanna_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.2,
+          "file": "shared/swell.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.7,
+          "file": "shared/soft_bump.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.07,
+      "end": 10.26,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "low front",
+      "asset": "",
+      "state": "",
+      "vo": "But it doesn't even get dizzy.",
+      "note": "Low front view: the giraffe swings its head straight back up to full height, calm, blinks and chews. No wobble.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/savanna_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.15,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.5,
+          "file": "shared/blink.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.26,
+      "end": 14.74,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, its huge heart pumps with about double our blood pressure.",
+      "note": "X-ray side view: a ghost giraffe with a huge red heart in its chest and a long artery up the neck, a small ghost human beside it. Both hearts beat; the giraffe's pulses are bigger and stronger and race all the way up to the head.",
+      "sfx": [
+        {
+          "at": 1.5,
+          "file": "shared/heart_beat.wav",
+          "role": "hero"
+        },
+        {
+          "at": 2.6,
+          "file": "shared/heart_beat.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.74,
+      "end": 19.55,
+      "type": "cross_section",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "Valves in its neck veins snap shut, so blood can't rush down.",
+      "note": "Cut-away of a neck vein with the head lowered: blood cells start to slide back down, two valve flaps snap shut across the vein and the cells pile up on top of them.",
+      "sfx": [
+        {
+          "at": 1.85,
+          "file": "shared/valve_snap.wav",
+          "role": "hero"
+        },
+        {
+          "at": 3.0,
+          "file": "shared/wet_slide.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 19.55,
+      "end": 24.27,
+      "type": "macro",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "And a sponge of tiny vessels below its brain soaks up the surge.",
+      "note": "Macro under the brain: a pressure surge races up the artery into a sponge-like web of tiny vessels, spreads out through them and fades; the brain above stays calm.",
+      "sfx": [
+        {
+          "at": 0.6,
+          "file": "shared/swell.wav",
+          "role": "action"
+        },
+        {
+          "at": 3.2,
+          "file": "shared/soak.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 24.27,
+      "end": 29.68,
+      "type": "wide",
+      "camera": "pull_out",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "So it can drink, then swing right back up.",
+      "note": "Wide sunset savanna: the giraffe drinks, then swings its head right back up and stands tall; a second giraffe and acacias behind; slow pull-out to the end.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/savanna_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.2,
+          "file": "shared/water_lap.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.8,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        }
+      ]
+    }
+  ]
+}

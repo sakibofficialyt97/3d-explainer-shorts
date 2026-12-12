@@ -511,11 +511,126 @@ DIVE_KIT = {"underwater_bed.wav": underwater_bed, "regulator_breath.wav": regula
             "soda_pop.wav": soda_pop, "fizz.wav": fizz, "joint_ache.wav": joint_ache}
 
 
+def savanna_bed(sec=6.0):
+    """Evening savanna: warm dry wind in grass, a cicada shimmer and a few far-off bird calls."""
+    tt = t(sec)
+    n = len(tt)
+    wind = highpass(lowpass(rng.standard_normal(n), 1800), 200) * (0.55 + 0.45 * np.sin(2 * np.pi * 0.13 * tt) ** 2) * 0.3
+    cicada = highpass(rng.standard_normal(n), 6000) * (0.5 + 0.5 * np.sin(2 * np.pi * 38 * tt)) * 0.05
+    x = wind + cicada
+    for c in np.sort(rng.uniform(0.5, sec - 0.8, 4)):
+        i = int(c * SR)
+        seg = t(0.35)
+        f = 1400 - 500 * seg / 0.35
+        call = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * seg / 0.35) * 0.06
+        x[i:i + len(call)] += call[:n - i]
+    return x * env(n, 0.8, 1.0)
+
+
+def water_lap(sec=1.6):
+    """Animal lapping water: a few soft wet laps."""
+    n = len(t(sec))
+    x = np.zeros(n)
+    for k in range(4):
+        i = int((0.1 + k * 0.36) * SR)
+        bt = t(0.16)
+        lap = lowpass(rng.standard_normal(len(bt)), 1400) * np.sin(np.pi * bt / 0.16) ** 2
+        lap += np.sin(2 * np.pi * (300 + 900 * bt / 0.16) * bt) * np.exp(-bt * 25) * 0.4
+        x[i:i + len(bt)] += lap[:n - i]
+    return x
+
+
+def heart_beat(sec=1.0):
+    """Deep, soft lub-dub of a big heart."""
+    tt = t(sec)
+    n = len(tt)
+    x = np.zeros(n)
+    for start, f, a in ((0.0, 52.0, 1.0), (0.24, 64.0, 0.7)):
+        i = int(start * SR)
+        bt = t(0.3)
+        thump = np.sin(2 * np.pi * f * bt) * np.exp(-bt * 14) * a + lowpass(rng.standard_normal(len(bt)), 180) * np.exp(-bt * 20) * a * 0.5
+        x[i:i + len(bt)] += thump[:n - i]
+    return x
+
+
+def valve_snap(sec=0.35):
+    """Soft fleshy snap of a valve closing: a muted wet click."""
+    tt = t(sec)
+    return lowpass(rng.standard_normal(len(tt)), 1800) * np.exp(-tt * 45) + np.sin(2 * np.pi * 170 * tt) * np.exp(-tt * 30) * 0.5
+
+
+def soak(sec=1.2):
+    """Spongy soak: a pressure surge that softens into a damp hush."""
+    tt = t(sec)
+    n = len(tt)
+    surge = lowpass(rng.standard_normal(n), 500 + 1500 * np.exp(-tt * 3)) * np.exp(-tt * 3.5)
+    return surge * env(n, 0.06, 0.5)
+
+
+SAVANNA_KIT = {"savanna_bed.wav": savanna_bed, "water_lap.wav": water_lap, "heart_beat.wav": heart_beat,
+               "valve_snap.wav": valve_snap, "soak.wav": soak}
+
+
+def jungle_bed(sec=6.0):
+    """Humid rainforest: dense soft insects, dripping leaves and distant frogs."""
+    tt = t(sec)
+    n = len(tt)
+    x = highpass(lowpass(rng.standard_normal(n), 4000), 900) * 0.12
+    x += highpass(rng.standard_normal(n), 5000) * (0.5 + 0.5 * np.sin(2 * np.pi * 21 * tt)) * 0.04
+    for c in rng.uniform(0.3, sec - 0.4, 10):
+        i = int(c * SR)
+        bt = t(0.08)
+        frog = np.sin(2 * np.pi * 620 * bt) * np.sin(2 * np.pi * 35 * bt) * np.exp(-bt * 25) * 0.08
+        x[i:i + len(bt)] += frog[:n - i]
+    for c in rng.uniform(0.3, sec - 0.4, 5):
+        i = int(c * SR)
+        bt = t(0.12)
+        d = np.sin(2 * np.pi * (1500 - 3000 * bt) * bt) * np.exp(-bt * 40) * 0.07
+        x[i:i + len(bt)] += d[:n - i]
+    return x * env(n, 0.8, 1.0)
+
+
+def color_wash(sec=1.6):
+    """Warm rising wash for a colour change: soft filtered noise swelling up with a glassy sheen."""
+    tt = t(sec)
+    n = len(tt)
+    rise = lowpass(rng.standard_normal(n), 300 + 3000 * tt / sec) * np.sin(np.pi * tt / sec) ** 1.5
+    sheen = sum(np.sin(2 * np.pi * f * tt) for f in (880, 1320, 1760)) * 0.04 * (tt / sec)
+    return rise + sheen * env(n, 0.2, 0.5)
+
+
+def crystal_tink(sec=1.0):
+    """Tiny glassy crystal tinkles."""
+    tt = t(sec)
+    n = len(tt)
+    x = np.zeros(n)
+    for c in (0.0, 0.07, 0.16, 0.22, 0.35):
+        i = int(c * SR)
+        bt = t(0.5)
+        f = rng.uniform(3000, 5200)
+        ring = (np.sin(2 * np.pi * f * bt) + 0.4 * np.sin(2 * np.pi * f * 2.7 * bt)) * np.exp(-bt * 14) * rng.uniform(0.4, 1.0)
+        x[i:i + len(bt)] += ring[:n - i]
+    return x
+
+
+def paint_squish(sec=0.8):
+    """Thick paint squeezed out of a tube: a slow wet squelch."""
+    tt = t(sec)
+    n = len(tt)
+    return lowpass(rng.standard_normal(n), 600 + 400 * np.sin(2 * np.pi * 3 * tt)) * env(n, 0.1, 0.35) + \
+        np.sin(2 * np.pi * (120 + 60 * tt) * tt) * env(n, 0.1, 0.4) * 0.3
+
+
+CHAMELEON_KIT = {"jungle_bed.wav": jungle_bed, "color_wash.wav": color_wash, "crystal_tink.wav": crystal_tink,
+                 "paint_squish.wav": paint_squish}
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1:   # only the named kit, e.g. `python tools/make_sfx.py metal`
         os.makedirs(OUT, exist_ok=True)
-        kit = {"air": AIR_KIT, "skin": SKIN_KIT, "wood": WOOD_KIT, "dive": DIVE_KIT}.get(sys.argv[1], METAL_KIT)
+        kit = {"air": AIR_KIT, "skin": SKIN_KIT, "wood": WOOD_KIT, "dive": DIVE_KIT, "savanna": SAVANNA_KIT,
+               "chameleon": CHAMELEON_KIT}.get(sys.argv[1], METAL_KIT)
         for name, fn in kit.items():
             save(name, fn())
         sys.exit(0)

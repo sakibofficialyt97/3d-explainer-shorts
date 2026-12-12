@@ -1,0 +1,362 @@
+[
+ {
+  "text": "When",
+  "start": 0.12,
+  "end": 0.333
+ },
+ {
+  "text": "a",
+  "start": 0.333,
+  "end": 0.417
+ },
+ {
+  "text": "chameleon",
+  "start": 0.43,
+  "end": 1.028
+ },
+ {
+  "text": "spots",
+  "start": 1.06,
+  "end": 1.428
+ },
+ {
+  "text": "a",
+  "start": 1.46,
+  "end": 1.609
+ },
+ {
+  "text": "rival,",
+  "start": 1.62,
+  "end": 2.179
+ },
+ {
+  "text": "its",
+  "start": 2.18,
+  "end": 2.447
+ },
+ {
+  "text": "green",
+  "start": 2.5,
+  "end": 2.798
+ },
+ {
+  "text": "skin",
+  "start": 2.82,
+  "end": 3.306
+ },
+ {
+  "text": "turns",
+  "start": 3.38,
+  "end": 3.657
+ },
+ {
+  "text": "bright",
+  "start": 3.7,
+  "end": 4.137
+ },
+ {
+  "text": "orange.",
+  "start": 4.18,
+  "end": 4.877
+ },
+ {
+  "text": "You'd",
+  "start": 5.265,
+  "end": 5.53
+ },
+ {
+  "text": "think",
+  "start": 5.535,
+  "end": 5.752
+ },
+ {
+  "text": "it",
+  "start": 5.755,
+  "end": 5.957
+ },
+ {
+  "text": "squeezes",
+  "start": 5.989,
+  "end": 6.436
+ },
+ {
+  "text": "out",
+  "start": 6.469,
+  "end": 6.676
+ },
+ {
+  "text": "new",
+  "start": 6.708,
+  "end": 6.916
+ },
+ {
+  "text": "paint.",
+  "start": 6.948,
+  "end": 7.504
+ },
+ {
+  "text": "But",
+  "start": 7.892,
+  "end": 8.1
+ },
+ {
+  "text": "there's",
+  "start": 8.132,
+  "end": 8.43
+ },
+ {
+  "text": "no",
+  "start": 8.451,
+  "end": 8.659
+ },
+ {
+  "text": "paint",
+  "start": 8.691,
+  "end": 9.125
+ },
+ {
+  "text": "at",
+  "start": 9.18,
+  "end": 9.327
+ },
+ {
+  "text": "all.",
+  "start": 9.34,
+  "end": 9.769
+ },
+ {
+  "text": "You",
+  "start": 10.157,
+  "end": 10.395
+ },
+ {
+  "text": "see,",
+  "start": 10.427,
+  "end": 10.966
+ },
+ {
+  "text": "its",
+  "start": 10.987,
+  "end": 11.195
+ },
+ {
+  "text": "skin",
+  "start": 11.227,
+  "end": 11.713
+ },
+ {
+  "text": "holds",
+  "start": 11.787,
+  "end": 12.214
+ },
+ {
+  "text": "tiny",
+  "start": 12.267,
+  "end": 12.583
+ },
+ {
+  "text": "crystals",
+  "start": 12.597,
+  "end": 13.4
+ },
+ {
+  "text": "stacked",
+  "start": 13.547,
+  "end": 13.943
+ },
+ {
+  "text": "in",
+  "start": 13.957,
+  "end": 14.11
+ },
+ {
+  "text": "a",
+  "start": 14.127,
+  "end": 14.255
+ },
+ {
+  "text": "neat",
+  "start": 14.267,
+  "end": 14.544
+ },
+ {
+  "text": "grid.",
+  "start": 14.587,
+  "end": 14.972
+ },
+ {
+  "text": "Packed",
+  "start": 15.36,
+  "end": 15.82
+ },
+ {
+  "text": "tight,",
+  "start": 15.873,
+  "end": 16.411
+ },
+ {
+  "text": "they",
+  "start": 16.433,
+  "end": 16.651
+ },
+ {
+  "text": "reflect",
+  "start": 16.673,
+  "end": 17.11
+ },
+ {
+  "text": "blue,",
+  "start": 17.152,
+  "end": 17.716
+ },
+ {
+  "text": "which",
+  "start": 17.97,
+  "end": 18.25
+ },
+ {
+  "text": "mixes",
+  "start": 18.271,
+  "end": 18.639
+ },
+ {
+  "text": "with",
+  "start": 18.671,
+  "end": 18.889
+ },
+ {
+  "text": "yellow",
+  "start": 18.91,
+  "end": 19.279
+ },
+ {
+  "text": "skin",
+  "start": 19.31,
+  "end": 19.738
+ },
+ {
+  "text": "to",
+  "start": 19.79,
+  "end": 19.939
+ },
+ {
+  "text": "look",
+  "start": 19.95,
+  "end": 20.169
+ },
+ {
+  "text": "green.",
+  "start": 20.19,
+  "end": 20.644
+ },
+ {
+  "text": "Excited,",
+  "start": 21.032,
+  "end": 21.871
+ },
+ {
+  "text": "it",
+  "start": 21.872,
+  "end": 22.08
+ },
+ {
+  "text": "spreads",
+  "start": 22.112,
+  "end": 22.595
+ },
+ {
+  "text": "the",
+  "start": 22.612,
+  "end": 22.755
+ },
+ {
+  "text": "crystals",
+  "start": 22.772,
+  "end": 23.21
+ },
+ {
+  "text": "apart,",
+  "start": 23.232,
+  "end": 23.93
+ },
+ {
+  "text": "and",
+  "start": 23.952,
+  "end": 24.045
+ },
+ {
+  "text": "they",
+  "start": 24.045,
+  "end": 24.266
+ },
+ {
+  "text": "reflect",
+  "start": 24.267,
+  "end": 24.842
+ },
+ {
+  "text": "orange",
+  "start": 24.906,
+  "end": 25.417
+ },
+ {
+  "text": "instead.",
+  "start": 25.472,
+  "end": 26.032
+ },
+ {
+  "text": "So",
+  "start": 26.42,
+  "end": 26.67
+ },
+ {
+  "text": "its",
+  "start": 26.702,
+  "end": 26.857
+ },
+ {
+  "text": "colors",
+  "start": 26.87,
+  "end": 27.417
+ },
+ {
+  "text": "show",
+  "start": 27.501,
+  "end": 27.747
+ },
+ {
+  "text": "its",
+  "start": 27.75,
+  "end": 27.949
+ },
+ {
+  "text": "mood",
+  "start": 27.981,
+  "end": 28.574
+ },
+ {
+  "text": "more",
+  "start": 28.7,
+  "end": 28.978
+ },
+ {
+  "text": "than",
+  "start": 29.02,
+  "end": 29.202
+ },
+ {
+  "text": "its",
+  "start": 29.21,
+  "end": 29.337
+ },
+ {
+  "text": "hiding",
+  "start": 29.35,
+  "end": 29.708
+ },
+ {
+  "text": "spot.",
+  "start": 29.74,
+  "end": 30.265
+ }
+]

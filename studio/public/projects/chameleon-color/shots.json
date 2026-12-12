@@ -1,0 +1,198 @@
+{
+  "title": "How Chameleons Change Color 😮",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceover": "vo.mp3",
+  "music": null,
+  "captions": true,
+  "brand": {},
+  "shots": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.07,
+      "type": "wide",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "When a chameleon spots a rival, its green skin turns bright orange.",
+      "note": "Madagascar rainforest branch. A green chameleon grips a mossy branch; a rival appears on a branch nearby, its turret eye swivels to it and its skin flushes bright orange with dark bands.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/jungle_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.0,
+          "file": "shared/blink.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.2,
+          "file": "shared/color_wash.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.07,
+      "end": 7.7,
+      "type": "medium",
+      "camera": "auto",
+      "action": true,
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You'd think it squeezes out new paint.",
+      "note": "Side view: an imagined glowing paint tube squeezes orange paint onto the chameleon's back.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/jungle_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.9,
+          "file": "shared/paint_squish.wav",
+          "role": "action"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.7,
+      "end": 9.96,
+      "type": "medium",
+      "camera": "auto",
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "But there's no paint at all.",
+      "note": "The paint tube and paint pop away; the camera pushes in on the bare, bumpy skin. No paint at all.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/jungle_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 0.25,
+          "file": "shared/pop.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.96,
+      "end": 15.17,
+      "type": "cross_section",
+      "camera": "auto",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "You see, its skin holds tiny crystals, stacked in a neat grid.",
+      "note": "Cut-away block of chameleon skin: a yellow pigment layer on top, and below it cells packed with tiny crystals stacked in a neat grid that glints as the camera pushes in.",
+      "sfx": [
+        {
+          "at": 0.8,
+          "file": "shared/swell.wav",
+          "role": "action"
+        },
+        {
+          "at": 2.6,
+          "file": "shared/crystal_tink.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 15.17,
+      "end": 20.84,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "Packed tight, they reflect blue, which mixes with yellow skin to look green.",
+      "note": "Macro of the tightly packed crystal grid: a white light beam comes in, a blue beam bounces back out, passes the yellow layer and comes out green.",
+      "sfx": [
+        {
+          "at": 1.4,
+          "file": "shared/shimmer.wav",
+          "role": "detail"
+        },
+        {
+          "at": 1.9,
+          "file": "shared/crystal_tink.wav",
+          "role": "detail"
+        },
+        {
+          "at": 4.6,
+          "file": "shared/color_wash.wav",
+          "role": "detail"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 20.84,
+      "end": 26.23,
+      "type": "macro",
+      "camera": "auto",
+      "action": true,
+      "angle": "front 3/4",
+      "asset": "",
+      "state": "",
+      "vo": "Excited, it spreads the crystals apart, and they reflect orange instead.",
+      "note": "The crystals spread apart; the bounced beam turns orange and the skin above glows orange.",
+      "sfx": [
+        {
+          "at": 1.2,
+          "file": "shared/whoosh.wav",
+          "role": "action"
+        },
+        {
+          "at": 1.6,
+          "file": "shared/crystal_tink.wav",
+          "role": "detail"
+        },
+        {
+          "at": 3.9,
+          "file": "shared/color_wash.wav",
+          "role": "hero"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 26.23,
+      "end": 32.47,
+      "type": "wide",
+      "camera": "pull_out",
+      "angle": "side",
+      "asset": "",
+      "state": "",
+      "vo": "So its colors show its mood, more than its hiding spot.",
+      "note": "Wide rainforest: the orange chameleon displays at its dark rival, which backs off; slow pull-out to the end.",
+      "sfx": [
+        {
+          "at": 0,
+          "file": "shared/jungle_bed.wav",
+          "role": "bed"
+        },
+        {
+          "at": 1.2,
+          "file": "shared/soft_bump.wav",
+          "role": "detail"
+        }
+      ]
+    }
+  ]
+}

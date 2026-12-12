@@ -48,7 +48,10 @@ USED = {"contact-lens": None, "bruise-color": None,
         "woodpecker-headaches": ["autumn oak forest at golden hour", "woodpecker head cut-away against a trunk",
                                  "human head cut-away hitting a trunk"],
         "diver-bends": ["sunlit coral reef underwater with a boat and anchor line", "blood vessel cut-away",
-                        "soda bottle studio"]}
+                        "soda bottle studio"],
+        "giraffe-blood": ["African savanna waterhole at golden hour with acacias", "x-ray giraffe vs human heart studio",
+                          "neck vein valve cut-away", "rete mirabile vessel net under the brain"],
+        "chameleon-color": ["Madagascar rainforest branches with a rival chameleon", "skin cut-away block with crystal lattice"]}
 
 PALETTES = [
     # wall, accent wall, wood, fabric, cabinet, metal

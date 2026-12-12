@@ -262,7 +262,8 @@ CHARACTERS = {
 # Videos already made, with their cast. Pick someone different (gender / skin / ethnicity / age) next time.
 USED = {"contact-lens": ["maya"], "bruise-color": ["maya"], "kidney-stones": ["omar", "priya"],
         "falling-elevator": ["malik", "lou"], "airplane-windows": ["nadia", "tom"], "goosebumps": ["aiko"],
-        "woodpecker-headaches": ["lucas"], "diver-bends": ["zara"]}
+        "woodpecker-headaches": ["lucas"], "diver-bends": ["zara"],
+        "giraffe-blood": ["kwame"], "chameleon-color": []}
 
 
 def _mpfb():

@@ -1,0 +1,7 @@
+wide | auto | front 3/4 | When a chameleon spots a rival, its green skin turns bright orange.
+medium | action | side | You'd think it squeezes out new paint.
+medium | auto | front 3/4 | But there's no paint at all.
+cross_section | auto | side | You see, its skin holds tiny crystals, stacked in a neat grid.
+macro | action | front 3/4 | Packed tight, they reflect blue, which mixes with yellow skin to look green.
+macro | action | front 3/4 | Excited, it spreads the crystals apart, and they reflect orange instead.
+wide | pull_out | side | So its colors show its mood, more than its hiding spot.

@@ -1,0 +1,372 @@
+[
+ {
+  "text": "When",
+  "start": 0.12,
+  "end": 0.309
+ },
+ {
+  "text": "a",
+  "start": 0.32,
+  "end": 0.437
+ },
+ {
+  "text": "giraffe",
+  "start": 0.45,
+  "end": 0.968
+ },
+ {
+  "text": "bends",
+  "start": 1.0,
+  "end": 1.337
+ },
+ {
+  "text": "to",
+  "start": 1.4,
+  "end": 1.549
+ },
+ {
+  "text": "drink,",
+  "start": 1.56,
+  "end": 2.099
+ },
+ {
+  "text": "its",
+  "start": 2.12,
+  "end": 2.328
+ },
+ {
+  "text": "head",
+  "start": 2.36,
+  "end": 2.718
+ },
+ {
+  "text": "drops",
+  "start": 2.76,
+  "end": 3.225
+ },
+ {
+  "text": "four",
+  "start": 3.32,
+  "end": 3.597
+ },
+ {
+  "text": "meters.",
+  "start": 3.64,
+  "end": 4.278
+ },
+ {
+  "text": "You'd",
+  "start": 4.666,
+  "end": 4.955
+ },
+ {
+  "text": "think",
+  "start": 4.976,
+  "end": 5.253
+ },
+ {
+  "text": "blood",
+  "start": 5.296,
+  "end": 5.643
+ },
+ {
+  "text": "would",
+  "start": 5.696,
+  "end": 5.914
+ },
+ {
+  "text": "flood",
+  "start": 5.936,
+  "end": 6.223
+ },
+ {
+  "text": "its",
+  "start": 6.256,
+  "end": 6.463
+ },
+ {
+  "text": "brain",
+  "start": 6.496,
+  "end": 6.853
+ },
+ {
+  "text": "and",
+  "start": 6.896,
+  "end": 7.1
+ },
+ {
+  "text": "knock",
+  "start": 7.131,
+  "end": 7.381
+ },
+ {
+  "text": "it",
+  "start": 7.386,
+  "end": 7.523
+ },
+ {
+  "text": "out.",
+  "start": 7.536,
+  "end": 7.878
+ },
+ {
+  "text": "But",
+  "start": 8.266,
+  "end": 8.586
+ },
+ {
+  "text": "it",
+  "start": 8.64,
+  "end": 8.793
+ },
+ {
+  "text": "doesn't",
+  "start": 8.806,
+  "end": 9.13
+ },
+ {
+  "text": "even",
+  "start": 9.146,
+  "end": 9.348
+ },
+ {
+  "text": "get",
+  "start": 9.359,
+  "end": 9.567
+ },
+ {
+  "text": "dizzy.",
+  "start": 9.599,
+  "end": 10.064
+ },
+ {
+  "text": "You",
+  "start": 10.452,
+  "end": 10.613
+ },
+ {
+  "text": "see,",
+  "start": 10.624,
+  "end": 11.147
+ },
+ {
+  "text": "its",
+  "start": 11.192,
+  "end": 11.451
+ },
+ {
+  "text": "huge",
+  "start": 11.504,
+  "end": 11.781
+ },
+ {
+  "text": "heart",
+  "start": 11.823,
+  "end": 12.101
+ },
+ {
+  "text": "pumps",
+  "start": 12.143,
+  "end": 12.511
+ },
+ {
+  "text": "with",
+  "start": 12.543,
+  "end": 12.746
+ },
+ {
+  "text": "about",
+  "start": 12.762,
+  "end": 13.061
+ },
+ {
+  "text": "double",
+  "start": 13.103,
+  "end": 13.405
+ },
+ {
+  "text": "our",
+  "start": 13.442,
+  "end": 13.572
+ },
+ {
+  "text": "blood",
+  "start": 13.582,
+  "end": 13.871
+ },
+ {
+  "text": "pressure.",
+  "start": 13.902,
+  "end": 14.549
+ },
+ {
+  "text": "Valves",
+  "start": 14.937,
+  "end": 15.285
+ },
+ {
+  "text": "in",
+  "start": 15.317,
+  "end": 15.466
+ },
+ {
+  "text": "its",
+  "start": 15.477,
+  "end": 15.685
+ },
+ {
+  "text": "neck",
+  "start": 15.717,
+  "end": 16.016
+ },
+ {
+  "text": "veins",
+  "start": 16.037,
+  "end": 16.523
+ },
+ {
+  "text": "snap",
+  "start": 16.597,
+  "end": 17.003
+ },
+ {
+  "text": "shut",
+  "start": 17.077,
+  "end": 17.532
+ },
+ {
+  "text": "so",
+  "start": 17.637,
+  "end": 17.845
+ },
+ {
+  "text": "blood",
+  "start": 17.877,
+  "end": 18.283
+ },
+ {
+  "text": "can't",
+  "start": 18.357,
+  "end": 18.655
+ },
+ {
+  "text": "rush",
+  "start": 18.677,
+  "end": 18.954
+ },
+ {
+  "text": "down.",
+  "start": 18.997,
+  "end": 19.358
+ },
+ {
+  "text": "And",
+  "start": 19.746,
+  "end": 19.953
+ },
+ {
+  "text": "a",
+  "start": 19.986,
+  "end": 20.134
+ },
+ {
+  "text": "sponge",
+  "start": 20.146,
+  "end": 20.522
+ },
+ {
+  "text": "of",
+  "start": 20.546,
+  "end": 20.748
+ },
+ {
+  "text": "tiny",
+  "start": 20.781,
+  "end": 21.148
+ },
+ {
+  "text": "vessels",
+  "start": 21.18,
+  "end": 21.527
+ },
+ {
+  "text": "below",
+  "start": 21.58,
+  "end": 21.893
+ },
+ {
+  "text": "its",
+  "start": 21.906,
+  "end": 22.166
+ },
+ {
+  "text": "brain",
+  "start": 22.22,
+  "end": 22.674
+ },
+ {
+  "text": "soaks",
+  "start": 22.779,
+  "end": 23.077
+ },
+ {
+  "text": "up",
+  "start": 23.099,
+  "end": 23.268
+ },
+ {
+  "text": "the",
+  "start": 23.286,
+  "end": 23.467
+ },
+ {
+  "text": "surge.",
+  "start": 23.499,
+  "end": 24.071
+ },
+ {
+  "text": "So",
+  "start": 24.459,
+  "end": 24.666
+ },
+ {
+  "text": "it",
+  "start": 24.679,
+  "end": 24.833
+ },
+ {
+  "text": "can",
+  "start": 24.849,
+  "end": 24.98
+ },
+ {
+  "text": "drink,",
+  "start": 24.991,
+  "end": 25.496
+ },
+ {
+  "text": "then",
+  "start": 25.79,
+  "end": 26.089
+ },
+ {
+  "text": "swing",
+  "start": 26.11,
+  "end": 26.537
+ },
+ {
+  "text": "right",
+  "start": 26.59,
+  "end": 26.867
+ },
+ {
+  "text": "back",
+  "start": 26.909,
+  "end": 27.128
+ },
+ {
+  "text": "up.",
+  "start": 27.149,
+  "end": 27.479
+ }
+]

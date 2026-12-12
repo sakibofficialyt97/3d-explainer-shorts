@@ -1,0 +1,7 @@
+wide | auto | front 3/4 | When a giraffe bends to drink, its head drops four meters.
+medium | action | side | You'd think blood would flood its brain and knock it out.
+medium | auto | low front | But it doesn't even get dizzy.
+cross_section | auto | side | You see, its huge heart pumps with about double our blood pressure.
+cross_section | action | side | Valves in its neck veins snap shut, so blood can't rush down.
+macro | auto | front 3/4 | And a sponge of tiny vessels below its brain soaks up the surge.
+wide | pull_out | side | So it can drink, then swing right back up.
